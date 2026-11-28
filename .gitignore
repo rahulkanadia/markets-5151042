@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env*.local
+data/*.xlsx
+data/*.xls
+data/*.xlsb
+data/*.csv
+*.log
+.vercel/
